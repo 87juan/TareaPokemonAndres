@@ -1,0 +1,23 @@
+
+.card-news-container{
+    border-bottom: 1px solid #e8e8e8;
+    margin-top: 20px;
+    padding-bottom: 30px;
+}
+.tamaño{
+    width: 5cm;
+    height: 6cm;
+}
+.tamañoIM{
+    width: 3cm;
+    height: 3cm;
+}
+
+a{
+    font-size: 13px;
+    line-height: 15px;
+    color: #434343;
+    text-transform: uppercase;
+    text-decoration: none;
+}
+
